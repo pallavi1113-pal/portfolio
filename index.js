@@ -1,7 +1,7 @@
 const toggleButton = document.getElementById('mode-toggle');
 
 toggleButton.addEventListener('click', () => {
-  document.body.classList.toggle('light-mode'); // match CSS
+  document.body.classList.toggle('light-mode'); 
 
   // change icon based on mode
   if (document.body.classList.contains('light-mode')) {
